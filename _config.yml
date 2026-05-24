@@ -1,0 +1,20 @@
+remote_theme: pages-themes/time-machine@v0.2.0
+plugins:
+- jekyll-remote-theme # add this line to the plugins list if you already have one
+title: [Harish Nagar]
+description: [I am a Mechanical CAD Engineer
+with 3 years of experience in sheet
+metal design and drafting. I
+specialize in creating accurate 3D
+models, flat patterns, and
+fabrication drawings using
+AutoCAD and SolidWorks. I have a
+strong understanding of
+manufacturing processes, bending
+allowances, tolerances, and GD&T.
+
+I am detail-oriented, quality-
+focused, and committed to
+
+delivering practical, cost-effective
+design solutions.]
